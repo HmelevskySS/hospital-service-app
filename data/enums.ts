@@ -1,0 +1,5 @@
+export enum JobTitle {
+  DOCTOR = 'DOCTOR',
+  NURSE = 'NURSE',
+  ADMINISTRATION = 'ADMINISTRATION',
+}

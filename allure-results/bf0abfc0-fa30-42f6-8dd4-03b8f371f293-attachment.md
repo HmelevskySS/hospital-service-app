@@ -1,0 +1,64 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e5]:
+    - link "Hospital v0.0.1" [ref=e6] [cursor=pointer]:
+      - /url: /
+      - text: Hospital v0.0.1
+    - list [ref=e9]:
+      - listitem [ref=e10]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e12]:
+            - img [ref=e14]
+            - text: Home
+      - listitem [ref=e16]:
+        - link "Language" [ref=e17] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - generic [ref=e18]:
+            - img [ref=e20]
+            - text: Language
+      - listitem [ref=e22]:
+        - link "Account" [ref=e23] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - generic [ref=e24]:
+            - img [ref=e26]
+            - text: Account
+  - generic [ref=e28]:
+    - generic [ref=e31]:
+      - heading "Registration" [level=1] [ref=e34]
+      - generic [ref=e36]:
+        - form [ref=e37]:
+          - generic [ref=e38]:
+            - generic [ref=e39]: Username
+            - textbox "Your username" [active] [ref=e40]
+          - generic [ref=e41]:
+            - generic [ref=e42]: Email
+            - textbox "Email" [ref=e43]:
+              - /placeholder: Your email
+          - generic [ref=e44]:
+            - generic [ref=e45]: New password
+            - textbox "New password" [ref=e46]
+            - generic [ref=e48]:
+              - text: "Password strength:"
+              - list [ref=e49]:
+                - listitem [ref=e50]
+                - listitem [ref=e51]
+                - listitem [ref=e52]
+                - listitem [ref=e53]
+                - listitem [ref=e54]
+          - generic [ref=e55]:
+            - generic [ref=e56]: New password confirmation
+            - textbox "New password confirmation" [ref=e57]:
+              - /placeholder: Confirm the new password
+          - button "Register" [disabled] [ref=e58]
+        - paragraph
+        - generic [ref=e59]:
+          - text: If you want to sign in
+          - generic [ref=e60]:
+            - text: ", you can try the default accounts:"
+            - text: "- Administrator (login=\"admin\" and password=\"admin\")"
+            - text: "- User (login=\"user\" and password=\"user\")."
+    - paragraph [ref=e63]: Developed with ❤️ | Evooq 2019
+```

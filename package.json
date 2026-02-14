@@ -1,0 +1,23 @@
+{
+  "name": "evooq-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ci": "cross-env CI=true playwright test",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\"",
+    "report:allure": "npx allure generate --output test-results/allure-report allure-results",
+    "report:allure:open": "npx allure open test-results/allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "allure-playwright": "^3.4.5",
+    "cross-env": "^7.0.3",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  }
+}

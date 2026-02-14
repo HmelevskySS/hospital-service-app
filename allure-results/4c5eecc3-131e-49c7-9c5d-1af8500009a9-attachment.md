@@ -1,0 +1,68 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - text: Hospital v0.0.1
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e12]:
+              - img [ref=e14]
+              - text: Home
+        - listitem [ref=e16]:
+          - link [ref=e17] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - generic [ref=e18]:
+              - img [ref=e20]
+              - text: Language
+        - listitem [ref=e22]:
+          - link [ref=e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - generic [ref=e24]:
+              - img [ref=e26]
+              - text: Account
+    - generic [ref=e28]:
+      - generic [ref=e34]:
+        - heading [level=1] [ref=e35]: Welcome, dear Tester!
+        - paragraph [ref=e36]: This is a simple hospital web app
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - text: If you want to sign in
+            - generic [ref=e39]: ", you can try the default accounts: - Administrator (login=\"admin\" and password=\"admin\") - User (login=\"user\" and password=\"user\")."
+          - generic [ref=e40]:
+            - text: You don't have an account yet?
+            - link [ref=e41] [cursor=pointer]:
+              - /url: /account/register
+              - text: Register a new account
+      - paragraph [ref=e44]: Developed with ❤️ | Evooq 2019
+  - dialog [ref=e46]:
+    - document:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - heading "Sign in" [level=4] [ref=e50]
+          - button "Close" [ref=e51] [cursor=pointer]: x
+        - generic [ref=e54]:
+          - form [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: Username
+              - textbox "Username" [ref=e58]:
+                - /placeholder: Your username
+                - text: user
+            - generic [ref=e59]:
+              - generic [ref=e60]: Password
+              - textbox "Password" [ref=e61]:
+                - /placeholder: Your password
+                - text: user
+            - generic [ref=e63]:
+              - checkbox "Remember me" [ref=e64]
+              - text: Remember me
+            - button "Sign in" [active] [ref=e65] [cursor=pointer]
+          - paragraph
+          - generic [ref=e66]: Did you forget your password?
+          - generic [ref=e67]: You don't have an account yet? Register a new account
+```
